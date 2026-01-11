@@ -1,0 +1,208 @@
+/* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'JetBrains Mono', monospace;
+  color: #00ffcc;
+  overflow-x: hidden;
+  background: linear-gradient(120deg, #0f0f15, #1a0f2a, #0f1a2a);
+  background-size: 400% 400%;
+  animation: gradientBG 20s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 { font-size: 2.4rem; }
+h2 { color: #ff00cc; }
+p { line-height: 1.6; }
+
+section {
+  max-width: 900px;
+  margin: 6rem auto;
+  padding: 3rem;
+  background: rgba(17,17,17,0.55);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,255,204,0.2);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= HEADER ================= */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 1rem;
+  background: rgba(0,0,0,0.8);
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+header a {
+  color: #00ffcc;
+  margin: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+header a:hover { color: #ff00cc; }
+
+/* ================= BUTTONS ================= */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.6rem;
+  margin: 0.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #111;
+  background: #00ffcc;
+  box-shadow: 0 0 10px #00ffcc;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #ff00cc;
+  color: white;
+  box-shadow: 0 0 15px #ff00cc;
+}
+
+/* ================= SKILLS ================= */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+  gap: 2rem;
+  max-width: 900px;
+  margin: 3rem auto 0;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.skill img {
+  width: 46px;
+  height: 46px;
+  filter: drop-shadow(0 0 6px rgba(0,255,204,0.75));
+}
+
+.skill span {
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+}
+
+/* ================= SKILLS ================= */
+/* ================= SKILLS ================= */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+  gap: 2rem;
+  max-width: 900px;
+  margin: 3rem auto 0;
+  text-align: center;
+}
+
+/* Skill container */
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+/* Skill icon */
+.skill img {
+  width: 46px;
+  height: 46px;
+  filter: drop-shadow(0 0 6px rgba(0, 255, 204, 0.75));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Skill text */
+.skill span {
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  color: #00ffcc;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover effect - glow only, no box */
+.skill:hover {
+  transform: translateY(-5px) scale(1.1);
+}
+
+.skill:hover img {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 12px #00ffcc) drop-shadow(0 0 18px #00ffcc);
+}
+
+.skill:hover span {
+  color: #00ffcc;
+  text-shadow: 0 0 8px #00ffcc, 0 0 12px #00ffcc;
+}
+
+
+
+
+/* ================= ICON NORMALIZATION ================= */
+.devicon-github-original,
+.devicon-linkedin-plain {
+  color: #00ffcc;
+  filter: drop-shadow(0 0 6px rgba(0,255,204,0.8));
+}
+
+.devicon-github-original:hover,
+.devicon-linkedin-plain:hover {
+  color: #ff00cc;
+  filter: drop-shadow(0 0 10px rgba(255,0,204,0.9));
+}
+
+/* ================= TIMELINE ================= */
+.timeline {
+  position: relative;
+  margin-left: 20px;
+  border-left: 2px solid rgba(255,255,255,0.2);
+  text-align: left;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 2rem 0 2rem 2.5rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -9px;
+  top: 2.4rem;
+  width: 14px;
+  height: 14px;
+  background: #00ffcc;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #00ffcc;
+}
+
+.timeline-content {
+  background: rgba(20,20,30,0.6);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+/* ================= CANVAS ================= */
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+}
